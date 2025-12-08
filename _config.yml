@@ -1,0 +1,51 @@
+# Site Settings
+title: "ML Engineering & Research"
+email: your-email@example.com
+description: >-
+  Technical blog by a Staff ML Engineer. Deep dives into LLMs,
+  transformer architectures, paper implementations, and AI research.
+baseurl: ""  # Leave empty for custom domain
+url: "https://yourdomain.com"  # Update with your custom domain
+
+# Author Info
+author:
+  name: Your Name
+  email: your-email@example.com
+
+# Build Settings
+theme: minima
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+# Minima Specific
+minima:
+  skin: auto  # Follows system light/dark preference
+  date_format: "%b %-d, %Y"
+  social_links:
+    github: yourusername
+    linkedin: yourprofile
+    twitter: yourhandle  # Optional
+
+# Syntax Highlighting
+markdown: kramdown
+highlighter: rouge
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+  syntax_highlighter_opts:
+    block:
+      line_numbers: true
+
+# Exclude from build
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor/
+  - .bundle/
+  - .sass-cache/
+  - README.md
+  - LICENSE
+  - .DS_Store

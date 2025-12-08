@@ -1,0 +1,172 @@
+---
+---
+
+@import "minima";
+
+/* Custom Variables */
+$content-width: 900px;
+$on-laptop: 900px;
+
+/* Typography Improvements for Technical Content */
+.post-content {
+  font-size: 18px;
+  line-height: 1.7;
+
+  h2 {
+    margin-top: 2em;
+    margin-bottom: 0.5em;
+  }
+
+  h3 {
+    margin-top: 1.5em;
+    margin-bottom: 0.5em;
+  }
+}
+
+/* Code Block Styling */
+pre, code {
+  font-family: 'SF Mono', 'Monaco', 'Inconsolata', 'Fira Code', 'Droid Sans Mono', monospace;
+  font-size: 14px;
+}
+
+pre {
+  padding: 16px;
+  overflow-x: auto;
+  border-radius: 6px;
+
+  code {
+    border: 0;
+    padding: 0;
+  }
+}
+
+code {
+  padding: 2px 6px;
+  border-radius: 3px;
+}
+
+/* Inline code */
+p code, li code {
+  background-color: #f6f8fa;
+  color: #24292e;
+}
+
+/* Dark mode inline code */
+@media (prefers-color-scheme: dark) {
+  p code, li code {
+    background-color: #2d2d2d;
+    color: #e6e6e6;
+  }
+}
+
+/* Tag Styling */
+.post-tags {
+  margin-top: 1em;
+  margin-bottom: 1em;
+
+  a {
+    display: inline-block;
+    background: #f1f1f1;
+    padding: 4px 12px;
+    margin-right: 8px;
+    margin-bottom: 8px;
+    border-radius: 3px;
+    font-size: 14px;
+    text-decoration: none;
+    color: #333;
+
+    &:hover {
+      background: #e1e1e1;
+    }
+  }
+}
+
+/* Dark mode tags */
+@media (prefers-color-scheme: dark) {
+  .post-tags a {
+    background: #3a3a3a;
+    color: #e6e6e6;
+
+    &:hover {
+      background: #4a4a4a;
+    }
+  }
+}
+
+/* Image Styling */
+.post-content img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 2em auto;
+  border-radius: 4px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* Responsive YouTube/Notebook Embeds */
+.embed-container {
+  position: relative;
+  padding-bottom: 56.25%;
+  height: 0;
+  overflow: hidden;
+  max-width: 100%;
+  margin: 2em 0;
+
+  iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+  }
+}
+
+/* Table Styling for Data/Results */
+table {
+  width: 100%;
+  margin: 2em 0;
+  border-collapse: collapse;
+
+  th, td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+  }
+
+  th {
+    background-color: #f6f8fa;
+    font-weight: 600;
+  }
+
+  tr:hover {
+    background-color: #f6f8fa;
+  }
+}
+
+/* Dark mode tables */
+@media (prefers-color-scheme: dark) {
+  table {
+    th {
+      background-color: #2d2d2d;
+    }
+
+    th, td {
+      border-bottom-color: #444;
+    }
+
+    tr:hover {
+      background-color: #2d2d2d;
+    }
+  }
+}
+
+/* Mobile Responsiveness */
+@media screen and (max-width: 600px) {
+  .post-content {
+    font-size: 16px;
+  }
+
+  pre, code {
+    font-size: 13px;
+  }
+}
