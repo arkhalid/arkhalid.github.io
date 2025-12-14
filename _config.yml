@@ -1,16 +1,16 @@
 # Site Settings
 title: "ML Engineering & Research"
-email: your-email@example.com
+email: arkhalid1@gmail.com
 description: >-
   Technical blog by a Staff ML Engineer. Deep dives into LLMs,
   transformer architectures, paper implementations, and AI research.
-baseurl: ""  # Leave empty for custom domain
-url: "https://yourdomain.com"  # Update with your custom domain
+baseurl: ""  # Empty for user site
+url: "https://arkhalid.github.io"
 
 # Author Info
 author:
-  name: Your Name
-  email: your-email@example.com
+  name: Abdul Rafay Khalid
+  email: arkhalid1@gmail.com
 
 # Build Settings
 theme: minima
@@ -24,9 +24,9 @@ minima:
   skin: auto  # Follows system light/dark preference
   date_format: "%b %-d, %Y"
   social_links:
-    github: yourusername
-    linkedin: yourprofile
-    twitter: yourhandle  # Optional
+    github: arkhalid
+    linkedin: arkhalid
+    twitter: arkhalid1
 
 # Syntax Highlighting
 markdown: kramdown

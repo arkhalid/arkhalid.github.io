@@ -28,4 +28,4 @@ This blog documents my journey exploring cutting-edge AI research and sharing pr
 
 ---
 
-*Connect with me on [GitHub](https://github.com/yourusername) or [LinkedIn](https://linkedin.com/in/yourprofile)*
+*Connect with me on [GitHub](https://github.com/arkhalid) or [LinkedIn](https://linkedin.com/in/arkhalid)*

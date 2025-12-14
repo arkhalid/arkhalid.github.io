@@ -51,7 +51,7 @@ This blog is built with:
 - **Rouge**: Syntax highlighting for Python and bash
 - **Utterances**: GitHub Issues-based comments for discussions
 
-The entire blog is [open source on GitHub](https://github.com/yourusername/yourrepo) - feel free to fork it or learn from the setup.
+The entire blog is [open source on GitHub](https://github.com/arkhalid/arkhalid.github.io) - feel free to fork it or learn from the setup.
 
 ## What's Next
 
@@ -96,4 +96,4 @@ Thanks for joining me on this journey. Let's learn together!
 
 ---
 
-*Have feedback or suggestions? Leave a comment below or find me on [GitHub](https://github.com/yourusername) or [LinkedIn](https://linkedin.com/in/yourprofile)*
+*Have feedback or suggestions? Leave a comment below or find me on [GitHub](https://github.com/arkhalid) or [LinkedIn](https://linkedin.com/in/arkhalid)*
